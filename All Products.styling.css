@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+nav{
+    flex: 1;
+    text-align: right;
+
+}
+nav ul{
+    display: inline-block;
+    list-style-type: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: rgb(78, 74, 74);
+}
+select{
+    border: 1px solid orangered;
+    padding: 5px;
+    margin-left: 80%;
+}
+.rating .fa{
+    color: orangered;
+}
+.col-4 img {
+    width: 20%;
+}
+.Section{
+    flex: 1;
+}
+.section h2{
+    margin-top: 0;
+    font size:28px;
+}
+.price{
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+select input{
+    padding: 8px;
+    margin:10px 0;
+    width: 150px;
+    font-size: 16px;
+}
+.button{
+    padding: 10px 20px;
+    background: white;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover{
+    background: orangered;
+}
+.details{
+    margin-top: 20px;
+}
+
+h4{
+    color: rgb(57, 55, 55);
+    font-weight: normal;
+
+}

@@ -1,0 +1,132 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+nav{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+    display: inline-block;
+    list-style-type: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+/*----cart items----*/
+
+.cart-page{
+    margin: 70px auto;
+    margin-left: 10%;
+}
+table{
+    width: 80%;
+    border-collapse: collapse;
+}
+.cart-info{
+    display: flex;
+    flex-wrap: wrap;
+}
+th{
+    text-align: left;
+    padding: 5px;
+    color: white;
+    background:orangered;
+    font-weight:normal;
+}
+td{
+    padding: 10px 5px;
+}
+td input{
+    width: 40px;
+    height:30px;
+    padding: 5px;
+}
+td a{
+    color:orangered;
+    font-size:12px;
+}
+td img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+.total-price{
+    display: flex;
+    justify-content:right;
+    margin-right: 21%;
+}
+.total-price table{
+    border-top: 3px solid orangered;
+    width: 70%;
+    max-width: 350px;
+}
+.footer{
+    background: black;
+    color: white;
+    font-size:14px;
+    padding: 60px 0 20px;
+}
+.footer p{
+    color: white;
+    margin-bottom: 20px;
+}
+.footer-col-1,.footer-col-2,.footer-col-3,.footer-col-4{
+        min-width: 250px;
+        margin-bottom: 20px;
+}
+.footer-col-1{
+    flex-basis: 30%;
+}
+.footer-col-2{
+    flex: 1;
+    text-align:center;
+}
+.footer-col-2 img{
+    width: 180px;
+    margin-bottom: 20px;
+}
+.footer-col-3,.footer-col-4{
+    flex-basis:12%;
+    text-align:center;
+}
+ul{
+    list-style-type: none;
+}.footer{
+    background: black;
+    color: white;
+    font-size:14px;
+    padding: 60px 0 20px;
+}
+.footer p{
+    color: white;
+    margin-bottom: 20px;
+}
+.footer-col-1,.footer-col-2,.footer-col-3,.footer-col-4{
+        min-width: 250px;
+        margin-bottom: 20px;
+}
+.footer-col-1{
+    flex-basis: 30%;
+}
+.footer-col-2{
+    flex: 1;
+    text-align: center;
+}
+.footer-col-2 img{
+    width: 180px;
+    margin-bottom: 20px;
+}
+.footer-col-3,.footer-col-4{
+    flex-basis:12%;
+    text-align: center;
+} 

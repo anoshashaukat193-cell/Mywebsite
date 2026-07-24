@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products</title>
+    <link rel="stylesheet" href="New all products.css.html">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .navbar {
+        display: flex;
+        align-items: center;
+        padding: 20px;
+    }
+
+    body {
+        font-family:poppins,'sans-serif';
+    }
+
+    nav {
+        flex: 1;
+        text-align: right;
+
+    }
+
+    nav ul {
+        display: inline-block;
+        text-decoration: none;
+    }
+
+    nav ul li {
+        display: inline-block;
+        margin-right: 20px;
+
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(104, 99, 99);
+    }
+
+    .all-products {
+        max-width: 1100px;
+        margin: 60px auto;
+        padding: 0 20px;
+    }
+
+    .products-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 40px;
+        
+    }
+
+    .products-header h2 {
+        font-weight: 600;
+}
+    
+
+    .products-header select {
+        padding: 6px 10px;
+        border: 1px solid #ff523b;
+        outline: none;
+      
+    }
+
+    .product-row {
+        display: flex;
+        gap: 20px;
+    }
+
+    .product-card {
+        flex: 1;
+    }
+
+    .product-card img {
+        width: 100%;
+    }
+
+    .product-card h4 {
+        font-weight: 300;
+        color: #555;
+        margin: 10px 0;
+    }
+
+    .rating {
+        color: #ff523b;
+        font-size: 14px;
+    }
+
+    .product-card p {
+        font-weight: 300;
+        color: #555;
+    }
+
+    .products-section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .product-row {
+        display: flex;
+        gap: 20px;
+    }
+
+    .product-card img {
+        width: 100%;
+    }
+
+    .product-card h4 {
+        font-weight: 300;
+        color: #555;
+        margin: 10px 0;
+    }
+
+    .product-card p {
+        font-weight: 300;
+        color: #555;
+    }
+
+    .rating {
+        color: #ff523b;
+        font-size: 14px;
+    }
+
+    .products-section {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .product-row {
+        display: flex;
+        gap: 20px;
+    }
+
+    .product-card {
+        flex: 1;
+        
+    }
+
+    .product-card img {
+        width: 100%;
+      
+         
+    }
+
+    .product-card h4 {
+        font-weight: 300;
+        color: #555;
+        margin: 10px 0;
+        
+    }
+
+    .product-card p {
+        font-weight: 300;
+        color: #555;
+        
+    }
+    .product-card:hover{
+         transform: translateY(-1px);
+    }
+
+    .rating {
+        color: #ff523b;
+        font-size: 14px;
+    }
+
+    .footer {
+        background: black;
+        color: grey;
+        font-size: 14px;
+        padding: 60px 0 20px;
+    }
+
+    .footer p {
+        color: grey;
+    }
+
+    .footer h3 {
+        color: white;
+        margin-bottom: 20px;
+    }
+
+    .footer-col-1,
+    .footer-col-2,
+    .footer-col-3 {
+        min-width: 250px;
+        margin-bottom: 20px;
+
+    }
+
+    .footer-col-1 {
+        flex-basis: 30%;
+    }
+
+    .footer-col-2 {
+        flex: 1;
+        text-align: center;
+    }
+
+    .footer-col-2 img {
+        width: 180px;
+        margin-bottom: 20px;
+    }
+
+    .footer-col-3,
+    .footer-col-4 {
+        flex-basis: 12px;
+        text-align: center;
+    }
+
+    ul {
+        list-style-type: none;
+    }
+    .footer {
+            padding: 60px 80px 30px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .footer h3 {
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* App buttons */
+        .app-buttons {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .app-buttons img {
+            width: 140px;
+            cursor: pointer;
+        }
+
+        /* Logo */
+        .logo {
+            margin-bottom: 15px;
+        }
+
+        .logo img {
+            max-width: 160px;
+        }
+
+        /* Links */
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer ul li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .footer ul li:hover {
+            color: #fff;
+        }
+
+        /* Divider */
+        .footer hr {
+            border: none;
+            border-top: 1px solid #333;
+            margin: 40px 0 20px;
+        }
+
+        /* Copyright */
+        .copyright {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            .footer {
+                padding: 40px 30px;
+            }
+        }
+</style>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="https://redstore-responsive-ecommerce.netlify.app/img/logo.png" width="125px">
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Product</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Account</a></li>
+                    </ul>
+
+                </nav>
+            </div>
+            <div class="all-products">
+
+                <div class="products-header">
+                    <h2>All Products</h2>
+                    <select>
+                        <option>Default sorting</option>
+                        <option>Sort by price</option>
+                        <option>Sort by popularity</option>
+                        <option>Sort by rating</option>
+                    </select>
+                </div>
+
+                <div class="product-row">
+
+                    <div class="product-card">
+                        <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-1.jpg">
+                        <h4>Red Printed T-shirt</h4>
+                        <div class="rating">★★★★★</div>
+                        <p>$50.00</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-2.jpg">
+                        <h4>Red Printed T-shirt</h4>
+                        <div class="rating">★★★★☆</div>
+                        <p>$50.00</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-3.jpg">
+                        <h4>Red Printed T-shirt</h4>
+                        <div class="rating">★★★★☆</div>
+                        <p>$50.00</p>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-4.jpg">
+                        <h4>Red Printed T-shirt</h4>
+                        <div class="rating">★★★★☆</div>
+                        <p>$50.00</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    </div>
+    </div>
+    <div class="products-section">
+
+        <div class="product-row">
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-3.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★★</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-4.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★★</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-5.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★★</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-6.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★★</div>
+                <p>$50.00</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="products-section">
+
+        <div class="product-row">
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-7.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★★</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-8.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★☆</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-9.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★★☆</div>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/product-10.jpg">
+                <h4>Red Printed T-shirt</h4>
+                <div class="rating">★★★☆☆</div>
+                <p>$50.00</p>
+            </div>
+
+        </div>
+
+    </div>
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Download App -->
+        <div class="footer-column">
+            <h3>Download Our App</h3>
+            <p>Download our app for Android and iOS mobile phone.</p>
+            <div class="app-buttons">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+            </div>
+        </div>
+
+        <!-- Logo & Description -->
+        <div class="footer-column">
+            <div class="logo">
+                <img src="https://redstore-responsive-ecommerce.netlify.app/img/logo.png" alt="RedStore Logo">
+            </div>
+            <p>
+                Our purpose is to sustainably make the pleasure and benefits of
+                sports accessible to the many.
+            </p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-column">
+            <h3>Useful Link</h3>
+            <ul>
+                <li>Coupon</li>
+                <li>Blogpost</li>
+                <li>Return Policy</li>
+                <li>Join Affiliate</li>
+            </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <ul>
+                <li>Facebook</li>
+                <li>Instagram</li>
+                <li>Twitter</li>
+                <li>YouTube</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        Copyright 2021 – © Md Nakibul Hassan
+    </p>
+</footer>
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
